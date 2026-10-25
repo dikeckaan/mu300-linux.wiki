@@ -21,7 +21,7 @@ Think of it as a Raspberry Pi that already has a 5G modem, a Wi-Fi access point 
 |---|---|
 | understand what you need and install it | [Installation](Installation) |
 | pick between Ubuntu, OpenWrt and OpenWrt with the control panel | [Choosing a System](Choosing-a-System) |
-| pick a kernel (5.4, 6.18 or 7.2) | [Kernels](Kernels) |
+| pick a kernel (5.4, 6.18, 7.2 or 7.3) | [Kernels](Kernels) |
 | get mobile data working, set an APN | [Mobile Data and APN](Mobile-Data-and-APN) |
 | change the hotspot, or join another Wi-Fi | [Wi-Fi Hotspot and Client](Wi-Fi-Hotspot-and-Client) |
 | read and send text messages | [SMS](SMS) |
@@ -69,9 +69,10 @@ changes, and where to read on:
   shell**, also after you set passwords. A device that never touched adb becomes open with this update; one where
   you ran `mu300-usb adb off`, or turned adb on with a key, stays as it was. To close it: `mu300-usb adb auth keys`
   (only authorised keys) or `mu300-usb adb off`. [Installation](Installation#adb-to-linux), [FAQ](FAQ)
-* **A web installer (beta):** [kaandikec.com/mu300-linux/web-installer](https://kaandikec.com/mu300-linux/web-installer/)
-  installs from Chrome or Edge over USB, with nothing to install on the computer. It has not been run against a
-  device yet by us; the text installer stays the supported way. [Installation](Installation)
+* **A web installer:** [kaandikec.com/mu300-linux/web-installer](https://kaandikec.com/mu300-linux/web-installer/)
+  installs from Chrome or Edge over USB, with nothing to install on the computer: you choose the system and the
+  kernel, and the device downloads the release itself. Run end to end on an F50 from Chrome on macOS; Windows, a
+  Linux computer and the U30 Air are not tested with it yet. [Installation](Installation)
 * **SMS forwarding: a service's own error counts.** "The answer must contain" (`errcode=0`, `code=0`, `ok=true`...)
   makes an HTTP 200 with an error in it a failed delivery, and the delivery log has a Clear button (issue #171).
   [SMS](SMS)
@@ -175,8 +176,8 @@ trying it costs you the server.
 
 * **Android stays.** Only one of the two runs at a time, and a reboot switches between them.
 * **The hardware stays what it is,** under either system: no screen output (HDMI over USB-C does not work), no
-  speaker or microphone (voice calls with audio are work in progress), about 1.4 GB of the 2 GB RAM usable, because
-  the modem keeps the rest.
+  speaker or microphone (call audio is the optional audio extra), about 1.4 GB
+  of the 2 GB RAM usable, because the modem keeps the rest.
 
 ## A hobby project, at your own risk
 

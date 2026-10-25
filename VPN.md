@@ -64,7 +64,7 @@ not end up in your shell history. `mu300-toolkit` has a VPN menu.
 | VLESS, VMess, Trojan, Shadowsocks links; Xray JSON | Xray-core with hev-socks5-tunnel |
 | the same links behind the kill switch; sing-box JSON | sing-box |
 | Clash/mihomo YAML | mihomo (`mu300-extra install vpn-mihomo`) |
-| hysteria2, TUIC links; dae config | [dae](https://github.com/daeuniverse/dae), the eBPF proxy (`mu300-extra install vpn-dae`): needs kernel 6.18 or 7.2 of v2026.10.20 or newer (they carry BTF); never 5.4 |
+| hysteria2, TUIC links; dae config | [dae](https://github.com/daeuniverse/dae), the eBPF proxy (`mu300-extra install vpn-dae`): needs kernel 6.18, 7.2 or 7.3 of v2026.10.20 or newer (they carry BTF); never 5.4 |
 
 Tailscale's own traffic goes through the tunnel by default.
 
@@ -79,7 +79,7 @@ or dae list), refreshed by hand or on a schedule; a refresh overwrites edits mad
 |---|---|---|
 | `KILL_SWITCH` | 1 | nothing but the tunnel leaves the device, also while the tunnel is down |
 | `TAILSCALE` | 1 | Tailscale's traffic through the tunnel |
-| `IPV6` | auto | `auto`: IPv6 through the tunnel when the tunnel carries it, otherwise IPv6 is **blocked** beside the tunnel so nothing leaks past the kill switch (the IPv6 guard, v2); `1` always, `0` never |
+| `IPV6` | auto | `auto`: IPv6 through the tunnel when the tunnel carries it (a WireGuard or OpenVPN config's own IPv6 address; Xray, sing-box and mihomo are asked at every start, with a fetch through the tunnel, from the module release after v2.0.1 - before that they stay IPv4), otherwise IPv6 is **blocked** beside the tunnel so nothing leaks past the kill switch (the IPv6 guard, v2); `1` always, `0` never |
 | `REMOTE_DNS` | 1.1.1.1 | DNS for the device and its clients, through the tunnel |
 | `LAN_CIDRS` | empty | more networks that stay local (the device's own LAN always does) |
 
