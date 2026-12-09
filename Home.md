@@ -21,7 +21,7 @@ Think of it as a Raspberry Pi that already has a 5G modem, a Wi-Fi access point 
 |---|---|
 | understand what you need and install it | [Installation](Installation) |
 | pick between Ubuntu, OpenWrt and OpenWrt with the control panel | [Choosing a System](Choosing-a-System) |
-| pick a kernel (5.4, 6.18, 7.2 or 7.3) | [Kernels](Kernels) |
+| pick a kernel (5.4, 6.18 or 7.3) | [Kernels](Kernels) |
 | get mobile data working, set an APN | [Mobile Data and APN](Mobile-Data-and-APN) |
 | change the hotspot, or join another Wi-Fi | [Wi-Fi Hotspot and Client](Wi-Fi-Hotspot-and-Client) |
 | read and send text messages | [SMS](SMS) |
@@ -56,7 +56,7 @@ kernels to choose from; 5G/LTE internet shared over Wi-Fi and USB; SSH, and `adb
 SMS and USSD; an optional VPN module; a web panel on Ubuntu too (Cockpit with an MU300 page, optional); a
 `raspi-config`-like menu called `mu300-toolkit`; automatic fallback to Android; updates on the device.
 
-**Follow the project:** releases and news are announced on the Telegram channel, [t.me/mu300project](https://t.me/mu300project).
+**Follow the project:** releases and news are announced on the Telegram channel, [t.me/mu300project](https://t.me/mu300project). Questions and chat: the Telegram group, [t.me/mu300projectchat](https://t.me/mu300projectchat).
 
 ## New in v2026.10.25
 
@@ -176,7 +176,7 @@ trying it costs you the server.
 
 * **Android stays.** Only one of the two runs at a time, and a reboot switches between them.
 * **The hardware stays what it is,** under either system: no screen output (HDMI over USB-C does not work), no
-  speaker or microphone (call audio is the optional audio extra), about 1.4 GB
+  speaker or microphone (voice calls are not supported), about 1.4 GB
   of the 2 GB RAM usable, because the modem keeps the rest.
 
 ## A hobby project, at your own risk
